@@ -2,11 +2,11 @@
 
 # Entities
 
-## _[Refills](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#refills)_
+## _Refills_
 [Speed Flip Refill](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#speed-flip-refill)\
 [Jesus Refill](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#jesus-refill)
 
-## _[Controllers](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#controllers)_
+## _Controllers_
 [Flags On Awake Controller](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#flags-on-awake-controller)\
 [Disable Quick Respawn Controller](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#disable-quick-respawn-controller)\
 [Stylegrounds While Paused Controller](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#stylegrounds-while-paused-controller)\
@@ -16,35 +16,35 @@
 
 # Triggers
 
-## _[Logical Triggers](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#logical-triggers)_
+## _Logical Triggers_
 [Wait Until True Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#wait-until-true-trigger)\
 [Pulse Flag Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#pulse-flag-trigger)
 
-## _[Functional Triggers](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#functional-triggers)_
+## _Functional Triggers_
 [Cancel Death Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#cancel-death-trigger)\
 [Message Webhook Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#message-webhook-trigger)\
 [Stop Interacting Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#stop-interacting-trigger)
 
-## _[Joke Triggers](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#joke-triggers)_
+## _Joke Triggers_
 [DM tart Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#dm-tart-trigger)\
 [Micheal Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#micheal-trigger)
 <br/>
 
 # Decal Registry Attributes
 
-## _[Attributes](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#attributes)_
+## _Attributes_
 [Player Distance Fade](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#player-distance-fade)\
 [Clock hand](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#clock-hand)
 <br/>
 
 # Dialog Commands
 
-## _[Visual Commands](https://github.com/tart1997/MintChocolateHelper/wiki/Dialog-Commands#visual-commands)_
+## _Visual Commands_
 [Text Box breaker Commands](https://github.com/tart1997/MintChocolateHelper/wiki/Dialog-Commands#text-box-breaker-commands)
 <br/>
 
 # Lönn Scripts
 
-## _[Stylegrounds](https://github.com/tart1997/MintChocolateHelper/wiki/L%C3%B6nn-Scripts#stylegrounds)_
+## _Styleground Scripts_
 [Styleground Value Manipulator](https://github.com/tart1997/MintChocolateHelper/wiki/L%C3%B6nn-Scripts#styleground-value-manipulator)\
 [Close Styleground Groups](https://github.com/tart1997/MintChocolateHelper/wiki/L%C3%B6nn-Scripts#close-styleground-groups)
