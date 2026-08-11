@@ -2,7 +2,6 @@
 
 # <ins>Entities</ins>
   * _Refills_
-    <br>
     * [Speed Flip Refill](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#speed-flip-refill)
     * [Jesus Refill](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#jesus-refill)
     <br>
