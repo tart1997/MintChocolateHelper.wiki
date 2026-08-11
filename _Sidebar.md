@@ -4,6 +4,7 @@
   * _Refills_
     * [Speed Flip Refill](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#speed-flip-refill)
     * [Jesus Refill](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#jesus-refill)
+    <br>
   * _Controllers_
     * [Flags On Awake Controller](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#flags-on-awake-controller)
     * [Disable Quick Respawn Controller](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#disable-quick-respawn-controller)
@@ -15,10 +16,12 @@
   * _Logical Triggers_
     * [Wait Until True Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#wait-until-true-trigger)
     * [Pulse Flag Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#pulse-flag-trigger)
+    <br>
   * _Functional Triggers_
     * [Cancel Death Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#cancel-death-trigger)
     * [Message Webhook Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#message-webhook-trigger)
     * [Stop Interacting Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#stop-interacting-trigger)
+    <br>
   * _Joke Triggers_
     * [DM tart Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#dm-tart-trigger)
     * [Micheal Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#micheal-trigger)
