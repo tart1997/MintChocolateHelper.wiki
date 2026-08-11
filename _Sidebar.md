@@ -1,5 +1,3 @@
-[Home](https://github.com/tart1997/MintChocolateHelper/wiki)
-
 # <ins>Entities</ins>
   * _Refills_
     * [Speed Flip Refill](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#speed-flip-refill)
