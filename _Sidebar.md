@@ -12,7 +12,7 @@
 [Stylegrounds While Paused Controller](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#stylegrounds-while-paused-controller)\
 [Debris Tweaks Controller](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#debris-tweaks-controller)\
 [I Love Animated Tiles Controller](https://github.com/tart1997/MintChocolateHelper/wiki/Entities#i-love-animated-tiles-controller)
-<br/>
+<br/><br/>
 
 # Triggers
 
@@ -28,20 +28,20 @@
 ## _Joke Triggers_
 [DM tart Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#dm-tart-trigger)\
 [Micheal Trigger](https://github.com/tart1997/MintChocolateHelper/wiki/Triggers#micheal-trigger)
-<br/>
+<br/><br/>
 
 # Decal Registry Attributes
 
 ## _Attributes_
 [Player Distance Fade](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#player-distance-fade)\
 [Clock hand](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#clock-hand)
-<br/>
+<br/><br/>
 
 # Dialog Commands
 
 ## _Visual Commands_
 [Text Box breaker Commands](https://github.com/tart1997/MintChocolateHelper/wiki/Dialog-Commands#text-box-breaker-commands)
-<br/>
+<br/><br/>
 
 # Lönn Scripts
 
