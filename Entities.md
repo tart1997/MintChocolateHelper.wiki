@@ -1,26 +1,24 @@
-# Entities
+# Refills
 
-## Refills
-
-### Speed Flip Refill\
+## Speed Flip Refill
 Allan please add details
 
-### Jesus Refill
+## Jesus Refill
 Allan please add details
 
-## Controllers
+# Controllers
 
-### Flags On Awake Controller
+## Flags On Awake Controller
 Allan please add details
 
-### Disable Quick Respawn Controller
+## Disable Quick Respawn Controller
 Allan please add details
 
-### Stylegrounds While Paused Controller
+## Stylegrounds While Paused Controller
 Allan please add details
 
-### Debris Tweaks Controller
+## Debris Tweaks Controller
 Allan please add details
 
-### I Love Animated Tiles Controller
+## I Love Animated Tiles Controller
 Allan please add details
