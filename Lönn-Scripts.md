@@ -4,7 +4,7 @@
 Allan please add details
 
 ## _Close Styleground Groups_
-An extremely simple script with no inputs whose only job is to close every open styleground group in your stylegrounds window.  
+An extremely simple script with no inputs whose only job is to close every open styleground group that is currently open in your stylegrounds window.  
 <br>
 When you open Lönn, every styleground group defaults to being open which, _normally_ isn't that big of a big deal.  
 _However..._ If your working on a **massive** collaborative or solo project with a absurd number of stylegrounds and styleground groups, the styleground menu ends up becoming a visual clusterfuck that's just really hard to navigate and find exactly which group your looking for.  
