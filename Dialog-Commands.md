@@ -9,7 +9,8 @@ This command comes in 2 flavors
 Does exactly as previously described
 
 * {VVV}\
-Does almost the same as the lowercase version, but also disables the text shrink that normally accompanies textboxes with 4 or more lines of text
+Does almost the same as the lowercase version,\
+but also disables the text shrink that normally accompanies textboxes with 4 or more lines of text
 
 It should be noted that, as of the time of writing, if you use these commands on a dialog ID with less text than needed to break out of the box, the lines of text will be offset from where they normally would render in an unintentional and buggy way.  
 I might fix this eventually, but I honestly don't think I ever will because why would use ever use this command on text that can't escape the box??
