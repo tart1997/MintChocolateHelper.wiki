@@ -5,7 +5,7 @@ Allan please add details
 
 ## Pulse Flag Trigger
 Allan please add details
-<brk/><brk/><brk/>
+<br/><br/><br/>
 
 # Functional Triggers
 
@@ -17,7 +17,7 @@ Allan please add details
 
 ## Stop Interacting Trigger
 Allan please add details
-<brk/><brk/><brk/>
+<br/><br/><br/>
 
 # Joke Triggers
 
