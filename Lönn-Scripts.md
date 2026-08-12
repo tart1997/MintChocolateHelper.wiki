@@ -1,4 +1,4 @@
-# <ins>Stylegrounds</ins>
+# <ins>**Stylegrounds**</ins>
 
 ## **`Styleground Value Manipulator`**
 An extremely complicated script with many many inputs whose job is to allows mappers to randomize and manipulate large swaths of their stylegrounds all at once.  
