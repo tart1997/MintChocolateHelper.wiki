@@ -35,7 +35,7 @@ This will force the script to just generate that one number and nothing else.
   * Hover over the parameter name in Lönn when attempting to use the script to learn exactly how to use this.
 * `Enable Script`
   * The final safety net for both you and me, by checking this you understand exactly what your trying to do and can't get made at me if you made a mistake and fucked up your 200 stylegrounds.
-<br>
+<br/>
 
 ## **`Close Styleground Groups`**
 An extremely simple script with no inputs whose only job is to close every open styleground group that is currently open in your stylegrounds window.  
