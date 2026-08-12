@@ -63,11 +63,11 @@ after that just right click the persons name and look at the bottom of the list.
   * The URL of the discord webhook your trying to message.
   * I won't explain how to obtain this, if your tying to use this trigger you should already have this.
 * `Dialog`
-  * If Enabled, the trigger will read `Message` as an english.txt dialog ID, and will read from that if such ID exists.
+  * If Enabled, the trigger will read `Message` as an english.txt dialog ID, and will read from that ID if such ID exists.
 <br/>
 
 ## `Stop Interacting Trigger`
-Allan please add details  
+When this trigger is activated, it will attempt to kick the player out of any bino/lookout they might be using.
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
 * `None!`
@@ -77,15 +77,20 @@ Allan please add details
 # <ins>Joke Triggers</ins>
 
 ## `DM tart Trigger`
-Allan please add details  
+When this trigger is activated, it will really for real send me a discord message on discord for real.  
+This is essentially just a specialized version of the `Message Webhook Trigger`, but with a few extra features and guardrails.
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
 * `Identifier`
-  * E
+  * This is _intended_ to be name of the person sending this message, or at the very least the name of the map the message is coming from.
 * `Message`
-  * E
+  * The message that will be _attempted_ to be sent to me.
+  * This trigger has strict safeguards in place to avoid spamming or duplicate messages.
+  * A message will only be sent if it is different that the last one sent of the entirely of your current *SAVE FILE*,  
+meaning if you want to send the same message to me twice, you'll have to create an entirely new save file, or just send a different message first.
+  * By default is treated as plaintext and will be sent verbatim.
 * `Dialog`
-  * E
+  * If Enabled, the trigger will read `Message` as an english.txt dialog ID, and will read from that ID if such ID exists.
 <br/>
 
 ## `Micheal Trigger`
