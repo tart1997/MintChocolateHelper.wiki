@@ -13,7 +13,7 @@ When applied to a decal, that decals transparency will from then on be determine
 * `fadeOut` - Default Boolean: `false`
   * When set to true, fully inverts how this attribute works.
   * Being inside the inner radius makes the decal transparent, and being outside the outer radius makes the decal visible.
-* `deathBehaivor` - Default Enum: `staySame`
+* `deathBehavior` - Default Enum: `staySame`
   * Defines how this decal reacts when the player dies.
   * This attribute has three options:
   * `staySame`  
@@ -24,11 +24,11 @@ When applied to a decal, that decals transparency will from then on be determine
     * When the player dies, this decal fades _from_ `staySame` _to_ `snapTo` over 1 second.
 * `deathFadeSpeedMultiplier` - Default Float: `1.0`
   * A multiplier to how fast this decal fades out when the player dies.
-  * Only does anything if `deathBehaivor` is set to `fadeOut`
+  * Only does anything if `deathBehavior` is set to `fadeOut`
 
 Real Example (Ozone by ThySirSlime):
 ```xml
-<mint.playerDistanceFade innerRadius="50" outerRadius="140" deathBehaivor="fadeOut"/>
+<mint.playerDistanceFade innerRadius="50" outerRadius="140" deathBehavior="fadeOut"/>
 ```
 <br>
 
