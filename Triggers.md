@@ -4,14 +4,25 @@
 Allan please add details  
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
-* E
+* `Flag`
+  * E
+* `Delay`
+  * E
+* `One Use`
+  * E
+<br/>
 
 ## `Pulse Flag Trigger`
 Allan please add details  
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
-* E
-<br/>
+* `Flag`
+  * E
+* `Frames`
+  * E
+* `Invert`
+  * E
+<br/><br/><br/>
 
 # <ins>Functional Triggers</ins>
 
@@ -19,21 +30,35 @@ Allan please add details
 Allan please add details  
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
-* E
+* `Flag`
+  * E
+* `Delay`
+  * E
+* `Unregister Death In Stats`
+  * E
+<br/>
 
 ## `Message Webhook Trigger`
 Allan please add details  
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
-* E
-
+* `User`
+  * E
+* `Message`
+  * E
+* `Webhook`
+  * E
+* `Dialog`
+  * E
+<br/>
 
 ## `Stop Interacting Trigger`
 Allan please add details  
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
-* E
-<br/>
+* `None!`
+  * It just works. :)
+<br/><br/><br/>
 
 # <ins>Joke Triggers</ins>
 
@@ -41,10 +66,17 @@ Allan please add details
 Allan please add details  
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
-* E
+* `Identifier`
+  * E
+* `Message`
+  * E
+* `Dialog`
+  * E
+<br/>
 
 ## `Micheal Trigger`
 Micheal  
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
-* E
+* `None!`
+  * It just works. :)
