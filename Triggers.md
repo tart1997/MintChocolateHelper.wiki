@@ -2,6 +2,7 @@
 
 ## _Wait Until True Trigger_
 Allan please add details
+<br/><br/>
 
 ## _Pulse Flag Trigger_
 Allan please add details
@@ -11,9 +12,11 @@ Allan please add details
 
 ## _Cancel Death Trigger_
 Allan please add details
+<br/><br/>
 
 ## _Message Webhook Trigger_
 Allan please add details
+<br/><br/>
 
 ## _Stop Interacting Trigger_
 Allan please add details
@@ -23,6 +26,7 @@ Allan please add details
 
 ## _DM tart Trigger_
 Allan please add details
+<br/><br/>
 
 ## _Micheal Trigger_
 Micheal
