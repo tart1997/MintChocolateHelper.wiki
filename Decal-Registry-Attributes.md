@@ -1,8 +1,7 @@
 # <ins>Attributes</ins>
 
-## _Player Distance Fade_
-Allan please add details
-  
-<br>
-## _Clock hand_
+## **`<mint.playerDistanceFade/>`**
+When applied to a decal, that decals transparency will from now on be determined by the its distance from the player and 2 radii set by the mapper
+
+## **`<mint.clockHand/>`**
 Allan please add details 
