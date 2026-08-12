@@ -1,32 +1,32 @@
 # <ins>Logical Triggers</ins>
 
-## _Wait Until True Trigger_
+## `Wait Until True Trigger`
 Allan please add details
 <br/><br/>
 
-## _Pulse Flag Trigger_
+## `Pulse Flag Trigger`
 Allan please add details
 <br/><br/><br/>
 
 # <ins>Functional Triggers</ins>
 
-## _Cancel Death Trigger_
+## `Cancel Death Trigger`
 Allan please add details
 <br/><br/>
 
-## _Message Webhook Trigger_
+## `Message Webhook Trigger`
 Allan please add details
 <br/><br/>
 
-## _Stop Interacting Trigger_
+## `Stop Interacting Trigger`
 Allan please add details
 <br/><br/><br/>
 
 # <ins>Joke Triggers</ins>
 
-## _DM tart Trigger_
+## `DM tart Trigger`
 Allan please add details
 <br/><br/>
 
-## _Micheal Trigger_
+## `Micheal Trigger`
 Micheal
