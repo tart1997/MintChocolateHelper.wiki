@@ -3,12 +3,12 @@
 ## _Styleground Value Manipulator_
 An extremely complicated script with many many inputs whose job is to allows mappers to randomize and manipulate large swaths of their stylegrounds all at once.  
 You want your map to have 40 mist layers but don't want to go through the hassle of manually randomizing the positions and speeds of every single one?  
-Then this is the script for you
+Then this is the script for you.
   
 A big thing about this script through is that it is intentionally designed with a lot of friction.  
 Modifying stylegrounds is an irreversible process, and I've done everything in my power to assure that nothing bad will happen unless you specify ***EXACTLY*** what you want to happen **AND** sign away your right to be mad about any possible undesirable outcomes.
 
-#### **PARAMETERS FOR THIS SCRIPT:**
+#### <ins>**PARAMETERS FOR THIS SCRIPT:**</ins>
 * **Styleground Name**
 * **Styleground Texture**
 * **Styleground Group**
@@ -44,5 +44,5 @@ _However..._ If your working on a **massive** collaborative or solo project with
   
 With this script, you can just run it the moment you open Lönn and you'll be able to navigate your personally made styleground hell with ease!
 
-#### **PARAMETERS FOR THIS SCRIPT:**
+#### <ins>**PARAMETERS FOR THIS SCRIPT:**</ins>
 * None! It just works. :)
