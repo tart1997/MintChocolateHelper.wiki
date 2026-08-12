@@ -23,12 +23,12 @@
 
 # Decal Registry Attributes
   * ## **Attributes**
-    * [Player Distance Fade](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#player-distance-fade)
-    * [Clock hand](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#clock-hand)
+    * [<mint.playerDistanceFade/>](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#mintplayerdistancefade)
+    * [<mint.clockHand/>](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#mintclockhand)
 
 # Dialog Commands
   * ## **Visual Commands**
-    * [Text Box breaker Commands](https://github.com/tart1997/MintChocolateHelper/wiki/Dialog-Commands#text-box-breaker-commands)
+    * [Text Box breaker](https://github.com/tart1997/MintChocolateHelper/wiki/Dialog-Commands#text-box-breaker)
 
 # Lönn Scripts
   * ## **Styleground Scripts**
