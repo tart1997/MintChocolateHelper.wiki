@@ -16,23 +16,23 @@ Modifying stylegrounds is an irreversible process, and I've done everything in m
 `Target Layer`
   * All five of these parameters are designed for the sole purpose of selecting exactly which subset of all of your stylegrounds you want to modify.
   * With the exception of `Target Layer`, all of these parameters start off empty and the script will **refuse** to run unless all of them are filled in correctly.  
-  * For full and extended details on how to properly fill in all of these parameters, hover over the parameter name in Lönn when attempting to use the script!<br><br>
+  * For full and extended details on how to properly fill in all of these parameters, hover over the parameter name in Lönn when attempting to use the script!
 * `Attribute`
   * This parameter is supposed to be the styleground attribute that your attempting to modify.
-  * The script provides you with a handy list of every value modifiable in basic `Parallax` stylegrounds, but you can modify anything in any styleground as long as you provide the exact name.<br><br>
+  * The script provides you with a handy list of every value modifiable in basic `Parallax` stylegrounds, but you can modify anything in any styleground as long as you provide the exact name.
 * `Modifier Upper Bound`  
 `Modifier Lower Bound`
   * These are the parameters that are used to generate the number the script will use to modify your target styleground attribute.
   * Because there is no way to change the layout of a Lönn script midway through its use, this script is forced to assume the user wants to modify their target attribute using some amount of randomness.
   * If this is something you don't want to do, just put the same number in both the upper and lower bound,\
-This will force the script to just generate that one number and nothing else.<br><br>
+This will force the script to just generate that one number and nothing else.
 * `Operation`
-  * This parameter determines what the script will actually do to your chosen parameter using the number it generates.<br><br>
+  * This parameter determines what the script will actually do to your chosen parameter using the number it generates.
 * `Round To Integer`
-  * This parameter when enabled simply Rounds the result of whatever operation you chose to an integer. Simple as.<br><br>
+  * This parameter when enabled simply Rounds the result of whatever operation you chose to an integer. Simple as.
 * `Apply Scroll`
   * A Request from Butcherberries, this parameter is designed for the sole purpose of **FIXING** stylegrounds that were broken via moving the _room_ that contains them.
-  * Hover over the parameter name in Lönn when attempting to use the script to learn exactly how to use this.<br><br>
+  * Hover over the parameter name in Lönn when attempting to use the script to learn exactly how to use this.
 * `Enable Script`
   * The final safety net for both you and me, by checking this you understand exactly what your trying to do and can't get made at me if you made a mistake and fucked up your 200 stylegrounds.
 <br>
