@@ -49,7 +49,7 @@ When applied to a decal, that decal will begin to rotate and tick just like the 
 * `allowTickFlag` - Default String: ` `
   * If this flag is defined, this decal will only try to begin a tick, if this flag is set to true.
   * Notably, this does not freeze this decal if the specified flag is false.
-  * IE: If this decal is in the middle of a tick, and this flag is set to false, the current tick will still finish.
+    * `If this decal is in the middle of a tick, and this flag is set to false, the current tick will still finish.`
 * `easingFunction` - Default Enum: `Linear`
   * Determines the easing function this decal uses to move from one stop to the next.
   * This attribute has many many options:
