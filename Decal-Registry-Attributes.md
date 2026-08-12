@@ -4,15 +4,15 @@
 When applied to a decal, that decals transparency will from then on be determined by the its distance from the player and 2 radii set by the mapper.
 
 <ins>**PARAMETERS FOR THIS ATTRIBUTE:**</ins>
-* `innerRadius` - Default Float: `50`
+* `innerRadius` - Default Float: `50.0`
   * E
-* `outerRadius` - Default Float: `80`
+* `outerRadius` - Default Float: `80.0`
   * E
 * `fadeOut` - Default Boolean: `false`
   * E
 * `deathBehaivor` - Default Enum: `staySame`
   * E
-* `deathFadeSpeedMultiplier` - Default Float: `1`
+* `deathFadeSpeedMultiplier` - Default Float: `1.0`
   * E
 <br>
 
@@ -28,7 +28,7 @@ When applied to a decal, that decal will begin to rotate and tick just like the 
   * E
 * `stopNumber` - Default Integer: `12`
   * E
-* `tickSpeed` - Default Float: `1`
+* `tickSpeed` - Default Float: `1.0`
   * E
 * `delay` - Default Float: `0.1`
   * E
