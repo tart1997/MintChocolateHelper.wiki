@@ -1,4 +1,4 @@
-# <ins>Logical Triggers</ins>
+# <ins>**Logical Triggers**</ins>
 
 ## `Wait Until True Trigger`
 When this trigger is activated, it will begin checking every frame for if a given Flag/Expression is true,  
@@ -26,9 +26,9 @@ When this trigger is activated, it will enable a given flag for a given number o
 * `Invert`
   * When enabled, the flag pulse will be inverted.
   * I.E. `Flag` will be *disabled* for `Frames` frames, and then afterwards enabled.
-<br/><br/><br/>
+<br/><br/><br/><br/><br/>
 
-# <ins>Functional Triggers</ins>
+# <ins>**Functional Triggers**</ins>
 
 ## `Cancel Death Trigger`
 When this trigger is activated, it will attempt to "Unkill" the player and place them back at their current spawn point without the room reloading like normal.  
@@ -72,9 +72,9 @@ When this trigger is activated, it will attempt to kick the player out of any bi
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
 * `None!`
   * It just works. :)
-<br/><br/><br/>
+<br/><br/><br/><br/><br/>
 
-# <ins>Joke Triggers</ins>
+# <ins>**Joke Triggers**</ins>
 
 ## `DM tart Trigger`
 When this trigger is activated, it will really for real send me a discord message on discord for real.  
