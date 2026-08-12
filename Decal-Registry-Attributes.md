@@ -30,7 +30,7 @@ Real Example (Ozone by ThySirSlime):
 ```xml
 <mint.playerDistanceFade innerRadius="50" outerRadius="140" deathBehavior="fadeOut"/>
 ```
-<br>
+<br/>
 
 ## **`<mint.clockHand/>`**
 When applied to a decal, that decal will begin to rotate and tick just like the hands of a clock would, based on _several_ parameters.
