@@ -46,4 +46,5 @@ _However..._ If your working on a **massive** collaborative or solo project with
 With this script, you can just run it the moment you open Lönn and you'll be able to navigate your personally made styleground hell with ease!
 
 <ins>**PARAMETERS FOR THIS SCRIPT:**</ins>
-* None! It just works. :)
+* `None!`
+  * It just works. :)
