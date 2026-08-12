@@ -5,15 +5,15 @@ When applied to a decal, that decals transparency will from then on be determine
 
 <ins>**PARAMETERS FOR THIS ATTRIBUTE:**</ins>
 * `innerRadius` - Default Float: `50`
-  * 
+  * E
 * `outerRadius` - Default Float: `80`
-  * 
+  * E
 * `fadeOut` - Default Boolean: `false`
-  * 
+  * E
 * `deathBehaivor` - Default Enum: `staySame`
-  * 
+  * E
 * `deathFadeSpeedMultiplier` - Default Float: `1`
-  * 
+  * E
 <br>
 
 ## **`<mint.clockHand/>`**
@@ -21,18 +21,18 @@ When applied to a decal, that decal will begin to rotate and tick just like the 
 
 <ins>**PARAMETERS FOR THIS ATTRIBUTE:**</ins>
 * `alwaysUpdate` - Default Boolean: `false`
-  * 
+  * E
 * `randomStart` - Default Boolean: `false`
-  * 
+  * E
 * `backwards` - Default Boolean: `false`
-  * 
+  * E
 * `stopNumber` - Default Integer: `12`
-  * 
+  * E
 * `tickSpeed` - Default Float: `1`
-  * 
+  * E
 * `delay` - Default Float: `0.1`
-  * 
+  * E
 * `allowTickFlag` - Default String: ` `
-  * 
+  * E
 * `easingFunction` - Default Enum: `Linear`
-  * 
+  * E
