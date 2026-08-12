@@ -44,7 +44,7 @@ Most notably this can enable 24/7 safe teleportation of the player, for if you p
   * When this trigger is activated, it will wait this many *frames* before attempting to unkill the player.
 * `Unregister Death In Stats`
   * If Enabled, and the player is successfully unkilled, this setting will fully strike the death from the records **entirely**.
-  * It never happend.
+  * Like it never happened at all.
 <br/>
 
 ## `Message Webhook Trigger`
