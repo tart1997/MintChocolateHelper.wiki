@@ -25,6 +25,11 @@ When applied to a decal, that decals transparency will from then on be determine
 * `deathFadeSpeedMultiplier` - Default Float: `1.0`
   * A multiplier to how fast this decal fades out when the player dies.
   * Only does anything if `deathBehaivor` is set to `fadeOut`
+
+Real Example (Ozone by ThySirSlime):
+```
+<mint.playerDistanceFade innerRadius="50" outerRadius="140" deathBehaivor="fadeOut"/>
+```
 <br>
 
 ## **`<mint.clockHand/>`**
@@ -54,3 +59,8 @@ When applied to a decal, that decal will begin to rotate and tick just like the 
   * Determines the easing function this decal uses to move from one stop to the next.
   * This attribute has many many options:
     * `Linear`, `BackIn`, `BackOut`, `BackInOut`, `BigBackIn`, `BigBackOut`, `BigBackInOut`, `BounceIn`, `BounceOut`, `BounceInOut`, `CubeIn`, `CubeOut`, `CubeInOut`, `ElasticIn`, `ElasticOut`, `ElasticInOut`, `ExpoIn`, `ExpoOut`, `ExpoInOut`, `QuadIn`, `QuadOut`, `QuadInOut`, `QuintIn`, `QuintOut`, `QuintInOut`, `SineIn`, `SineOut`, `SineInOut`
+
+Real Example (Negative Time Mini Collab by nasc):
+```
+<mint.clockHand alwaysUpdate="true" randomStart="true" backwards="true" stopNumber="60" tickSpeed="0.5" delay="0.1" allowTickFlag="BeatDelayed" easingFunction="BounceOut"/>
+```
