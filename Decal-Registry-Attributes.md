@@ -9,6 +9,7 @@ When applied to a decal, that decals transparency will from then on be determine
 * `fadeOut` - Default Boolean: `false`
 * `deathBehaivor` - Default Enum: `staySame`
 * `deathFadeSpeedMultiplier` - Default Float: `1`
+<br>
 
 ## **`<mint.clockHand/>`**
 When applied to a decal, that decal will begin to rotate and tick just like the second hand of a clock would, based on several parameters.
