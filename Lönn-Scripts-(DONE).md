@@ -1,6 +1,6 @@
 # <ins>Stylegrounds</ins>
 
-## _Styleground Value Manipulator Script_
+## **`Styleground Value Manipulator`**
 An extremely complicated script with many many inputs whose job is to allows mappers to randomize and manipulate large swaths of their stylegrounds all at once.  
 You want your map to have 40 mist layers but don't want to go through the hassle of manually randomizing the positions and speeds of every single one?  
 Then this is the script for you.
@@ -37,7 +37,7 @@ This will force the script to just generate that one number and nothing else.
   * The final safety net for both you and me, by checking this you understand exactly what your trying to do and can't get made at me if you made a mistake and fucked up your 200 stylegrounds.
 <br>
 
-## _Close Styleground Groups Script_
+## **`Close Styleground Groups`**
 An extremely simple script with no inputs whose only job is to close every open styleground group that is currently open in your stylegrounds window.  
   
 Normally when you open Lönn, every styleground group defaults to being open which, _usually_ isn't that big of a big deal.  
