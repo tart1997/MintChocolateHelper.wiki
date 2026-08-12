@@ -1,5 +1,5 @@
 # <ins>Visual Commands</ins>
-## _Text Box breaker Commands_
+## **`Text Box breaker`**
 Normally when your creating dialog, if you put an extreme amount of text in a single ID without any implicit or manual line breaks, the Dialog system will insert some for you to make sure that text always stays within the bounds of the dialog box.  
 These commands disable this feature, allowing for text to break out of the bounds of the dialog box and keep running down the screen until it reaches an implicit or manual line break.  
 <br>
