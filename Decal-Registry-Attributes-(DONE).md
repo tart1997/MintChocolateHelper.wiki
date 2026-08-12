@@ -27,7 +27,7 @@ When applied to a decal, that decals transparency will from then on be determine
   * Only does anything if `deathBehaivor` is set to `fadeOut`
 
 Real Example (Ozone by ThySirSlime):
-```
+```xml
 <mint.playerDistanceFade innerRadius="50" outerRadius="140" deathBehaivor="fadeOut"/>
 ```
 <br>
@@ -61,6 +61,6 @@ When applied to a decal, that decal will begin to rotate and tick just like the 
     * `Linear`, `BackIn`, `BackOut`, `BackInOut`, `BigBackIn`, `BigBackOut`, `BigBackInOut`, `BounceIn`, `BounceOut`, `BounceInOut`, `CubeIn`, `CubeOut`, `CubeInOut`, `ElasticIn`, `ElasticOut`, `ElasticInOut`, `ExpoIn`, `ExpoOut`, `ExpoInOut`, `QuadIn`, `QuadOut`, `QuadInOut`, `QuintIn`, `QuintOut`, `QuintInOut`, `SineIn`, `SineOut`, `SineInOut`
 
 Real Example (Negative Time Mini Collab by nasc):
-```
+```xml
 <mint.clockHand alwaysUpdate="true" randomStart="true" backwards="true" stopNumber="60" tickSpeed="0.5" delay="0.1" allowTickFlag="BeatDelayed" easingFunction="BounceOut"/>
 ```
