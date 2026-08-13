@@ -1,6 +1,7 @@
 # <ins>**Refills**</ins>
 
 ## `Speed Flip Refill`
+<img width="217" height="179" alt="image" src="https://github.com/user-attachments/assets/a9afed82-c8aa-4fda-91bd-2379ca9754d0" />\
 A refill that, when collected, gives the player one Speed Flip refill charge.  
 When the player has a Speed Flip refill charge, the next time the player attempts to jump whilst mid air, their jump will be eaten and instead will be replaced by having their current _**vertical**_ speed inverted.
 
@@ -19,6 +20,7 @@ When the player has a Speed Flip refill charge, the next time the player attempt
 <br/>
 
 ## `Jesus Refill`
+<img width="178" height="139" alt="image" src="https://github.com/user-attachments/assets/e9123818-c2c2-431e-a065-c443c8016bd8" />\
 A Refill that, when collected, gives the player one Jesus refill charge.  
 When a player has a Jesus refill charge, the next time the player dies they will have the ability to dash out of their dead body and thus reviving themselves.  
 The player is not forced to use this charge and will still die if they don't dash.
@@ -39,7 +41,8 @@ The player is not forced to use this charge and will still die if they don't das
 # <ins>**Controllers**</ins>
 
 ## `Flags On Awake Controller`
-A controller that sets a list of flags at the very very begging of level load or respawn.
+<img width="193" height="144" alt="image" src="https://github.com/user-attachments/assets/6207c3a6-7cb3-4538-9150-68b5c28df01c" />\
+A controller that sets a list of flags at the very very beginning of level load or respawn.
 Use this if you need to set a flag on respawn, its your best and most versatile option.
 
 <ins>**PARAMETERS FOR THIS ENTITY:**</ins>
@@ -50,6 +53,7 @@ Use this if you need to set a flag on respawn, its your best and most versatile 
 <br/>
 
 ## `Disable Quick Respawn Controller`
+<img width="223" height="161" alt="image" src="https://github.com/user-attachments/assets/00279bca-a145-4d09-a1dd-7eb8ffd0a997" />\
 A controller that disables the players ability to speed up the death animation by pressing confirm.
 
 <ins>**PARAMETERS FOR THIS ENTITY:**</ins>
@@ -58,6 +62,7 @@ A controller that disables the players ability to speed up the death animation b
 <br/>
 
 ## `Stylegrounds While Paused Controller`
+<img width="225" height="161" alt="image" src="https://github.com/user-attachments/assets/7a98f585-4956-4b22-ab57-1aedbc0671c8" />\
 A controller that forces all stylegrounds in the current scene to run and animate even when the game is paused.
 
 <ins>**PARAMETERS FOR THIS ENTITY:**</ins>
@@ -67,6 +72,7 @@ A controller that forces all stylegrounds in the current scene to run and animat
 <br/>
 
 ## `Debris Tweaks Controller`
+<img width="223" height="143" alt="image" src="https://github.com/user-attachments/assets/484a24bb-961a-42b6-96a1-40e5d5d2f3f8" />\
 A controller that adds features to tileset debris that the mapper can customize.
 
 <ins>**PARAMETERS FOR THIS ENTITY:**</ins>
@@ -78,6 +84,7 @@ A controller that adds features to tileset debris that the mapper can customize.
 <br/>
 
 ## `I Love Animated Tiles Controller`
+<img width="220" height="167" alt="image" src="https://github.com/user-attachments/assets/3b9154dc-a310-4273-9d87-59eea3bdd07d" />\
 A controller that, when present, will force literally any entity that renders a tileset, vanilla or modded, to also render that tiles animated tiles if it has any, and if the entity doesn't already render them.
 
 <ins>**PARAMETERS FOR THIS ENTITY:**</ins>
