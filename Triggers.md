@@ -1,6 +1,7 @@
 # <ins>**Logical Triggers**</ins>
 
 ## `Wait Until True Trigger`
+<img width="293" height="177" alt="image" src="https://github.com/user-attachments/assets/447d1d81-bc0d-44fb-bd91-3defd1086eac" />\
 When this trigger is activated, it will begin checking every frame for if a given Flag/Expression is true,  
 and then when that Flag/Expression is finally true it will then, and only then, trigger whatever it's pointed at.
 Supports Frost Helper Session Expressions!
@@ -16,6 +17,7 @@ Supports Frost Helper Session Expressions!
 <br/>
 
 ## `Pulse Flag Trigger`
+<img width="206" height="194" alt="image" src="https://github.com/user-attachments/assets/6126787a-e733-401f-b9ae-0f114cfb516d" />\
 When this trigger is activated, it will enable a given flag for a given number of *frames*, and then afterwards disable the flag.
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
@@ -31,6 +33,7 @@ When this trigger is activated, it will enable a given flag for a given number o
 # <ins>**Functional Triggers**</ins>
 
 ## `Cancel Death Trigger`
+<img width="195" height="191" alt="image" src="https://github.com/user-attachments/assets/b008fc60-8212-4d52-b889-1350c0b839dc" />\
 When this trigger is activated, it will attempt to "Unkill" the player and place them back at their current spawn point without the room reloading like normal.  
 I.E. This trigger can't do anything if the death wipe has fully completed.  
 That is when the level actually begins the process of resetting itself, and in this state nothing can be done.  
@@ -48,7 +51,8 @@ Most notably this can enable 24/7 safe teleportation of the player, for if you p
 <br/>
 
 ## `Message Webhook Trigger`
-When activated, sends a given message to a discord webhook.
+<img width="206" height="205" alt="image" src="https://github.com/user-attachments/assets/90dc1a31-af80-4598-b434-a86caa016016" />\
+When this trigger is activated, it sends a specified message to a given discord webhook.
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
 * `Message`
@@ -67,6 +71,7 @@ after that just right click the persons name and look at the bottom of the list.
 <br/>
 
 ## `Stop Interacting Trigger`
+<img width="259" height="196" alt="image" src="https://github.com/user-attachments/assets/a289a40b-1bb6-442d-abd3-fc937990f44c" />\
 When this trigger is activated, it will attempt to kick the player out of any bino/lookout they might be using.
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
@@ -77,6 +82,7 @@ When this trigger is activated, it will attempt to kick the player out of any bi
 # <ins>**Joke Triggers**</ins>
 
 ## `DM tart Trigger`
+<img width="188" height="186" alt="image" src="https://github.com/user-attachments/assets/276d2356-8284-46f7-aff5-c59fdf76a182" />\
 When this trigger is activated, it will really for real send me a discord message on discord for real.  
 This is essentially just a specialized version of the `Message Webhook Trigger`, but with a few extra features and guardrails.
 
@@ -94,6 +100,7 @@ meaning if you want to send the same message to me twice, you'll have to create 
 <br/>
 
 ## `Micheal Trigger`
+<img width="186" height="184" alt="image" src="https://github.com/user-attachments/assets/30171134-ef6f-46eb-857b-2b2e3f6ef411" />\
 Micheal  
 
 <ins>**PARAMETERS FOR THIS TRIGGER:**</ins>
