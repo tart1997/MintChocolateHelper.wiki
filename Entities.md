@@ -1,7 +1,7 @@
 # <ins>**Refills**</ins>
 
 ## `Speed Flip Refill`
-<img width="853" height="480" alt="image" src="https://github.com/user-attachments/assets/72a69848-3c0a-4f3e-b7a1-bbd5444f1e94" />\
+<img width="204" height="187" alt="image" src="https://github.com/user-attachments/assets/22165297-48a3-43aa-b1dc-c9d3af54d24a" />\
 A refill that, when collected, gives the player one Speed Flip refill charge.  
 When the player has a Speed Flip refill charge, the next time the player attempts to jump whilst mid air, their jump will be eaten and instead will be replaced by having their current _**vertical**_ speed inverted.
 
