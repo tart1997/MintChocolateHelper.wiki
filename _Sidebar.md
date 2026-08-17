@@ -26,8 +26,12 @@
     * [<mint.playerDistanceFade/>](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#mintplayerdistancefade)
     * [<mint.clockHand/>](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes#mintclockhand)
 
+# Console Commands
+  * ## **Console Commands**
+    * [EncryptWebHook](https://github.com/tart1997/MintChocolateHelper/wiki/Console-Commands#encryptwebhook)
+
 # Dialog Commands
-  * ## **Visual Commands**
+  * ## **Dialog Commands**
     * [Text Box breaker](https://github.com/tart1997/MintChocolateHelper/wiki/Dialog-Commands#text-box-breaker)
 
 # Lönn Scripts
