@@ -68,6 +68,9 @@ after that just right click the persons name and look at the bottom of the list.
   * I won't explain how to obtain this, if your tying to use this trigger you should already have this.
 * `Dialog`
   * If Enabled, the trigger will read `Message` as an english.txt dialog ID, and will read from that ID if such ID exists.
+* `Encrypted`
+  * If Enabled, this trigger will treat the given webhook as if its encrypted and attempt to decrypt it.
+  * To Encrypt a webhook, use the console command `EncryptWebHook`!
 <br/>
 
 ## `Stop Interacting Trigger`
