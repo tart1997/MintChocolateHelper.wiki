@@ -80,7 +80,9 @@ A controller that adds features to tileset debris that the mapper can customize.
   * When enabled, will cause all the debris in your map to no longer quickly darken black after spawning.
   * Debris will also fade out more nicely this way.
 * `Wind Affected`
-  * When enabled, will cause all the debris in your map to affected by the current wind.
+  * When enabled, will cause all the debris in your map to affected and pushed around by the current wind.
+* `Player Affected`
+  * When enabled, will cause all the debris in your map to affected and pushed around by the player
 <br/>
 
 ## `I Love Animated Tiles Controller`
